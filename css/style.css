@@ -1,0 +1,76 @@
+*{
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+h1{
+    display: block;
+    color: aliceblue;
+}
+.digitalclock{
+    position: relative;
+   
+}
+
+.clockFrame{
+    width: 600px;
+    height: 300px;
+    background: rgba(255, 255, 255,0.09);
+    z-index: 200;
+    backdrop-filter: blur(5px);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.1);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+.countFrame{
+    width: 80px;
+    height: 90px;
+    border-radius: 5px;
+    background: rgba(255, 255, 255,0.02);
+    z-index: 200;
+    backdrop-filter: blur(5px);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.countFrame span{
+    color: rgb(12, 255, 53);
+}
+.first-Circle{
+    z-index: -100;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: linear-gradient(177deg,rgba(255, 225, 0, 1) 0%, rgba(252, 69, 69, 1) 81%);
+    position: absolute;
+    top: -60px;
+    left: -50px;
+}
+span{
+    color: aliceblue;
+    font-size: 50px;
+}
+.second-Circle
+{
+    z-index: -100;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background:linear-gradient(177deg,rgba(0, 255, 255, 1) 0%, rgba(69, 96, 252, 1) 81%);
+    position: absolute;
+    bottom: -50px;
+    right: -50px;
+}
